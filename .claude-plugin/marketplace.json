@@ -1,0 +1,16 @@
+{
+  "name": "sales-skills",
+  "description": "B2b sellers who want sharper discovery calls, honest deal qualification, focused demos, calm objection handling and follow-up emails that get a reply. 18 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "sales-skills",
+      "source": "./",
+      "description": "B2b sellers who want sharper discovery calls, honest deal qualification, focused demos, calm objection handling and follow-up emails that get a reply. 18 skills.",
+      "category": "productivity"
+    }
+  ]
+}

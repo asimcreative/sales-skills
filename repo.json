@@ -1,0 +1,84 @@
+{
+  "name": "sales-skills",
+  "title": "Sales Skills",
+  "headline": "b2b sellers who want sharper discovery calls, honest deal qualification, focused demos, calm objection handling and follow-up emails that get a reply",
+  "description": "Sales agent skills: discovery calls, MEDDICC, demos, cold email",
+  "intro": "Sales Skills is a free, open-source collection of 18 agent skills for B2B sales: prospect research, cold email, discovery call questions, BANT and MEDDICC deal qualification, product demos, objection handling, sales proposals, price negotiation, pipeline reviews and follow-up emails. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one real sales task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For account executives, founders who sell, freelancers and agencies pitching clients, and new sellers learning the job. You get skills that plan a discovery call, score a deal on evidence rather than hope, build a business case from the buyer's own numbers, run a demo around the buyer's problems, answer objections without pressure, write proposals and recap emails, prepare for a price negotiation, and review pipelines and lost deals honestly. The agent drafts and checks; it never sends messages, contacts buyers or changes CRM records without your OK.",
+  "accent": "#1f4d3a",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "sales",
+    "b2b-sales",
+    "sales-enablement",
+    "sales-coaching",
+    "discovery-call",
+    "sales-qualification",
+    "meddicc",
+    "bant",
+    "sales-demo",
+    "objection-handling",
+    "sales-proposal",
+    "negotiation",
+    "sales-pipeline",
+    "sales-forecasting",
+    "cold-email"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I have a discovery call tomorrow and don't know what to ask.",
+      "skill": "discovery-call-plan"
+    },
+    {
+      "problem": "Is this deal real, or am I just hoping?",
+      "skill": "deal-qualification-scorecard"
+    },
+    {
+      "problem": "The prospect says we're too expensive. What do I say?",
+      "skill": "objection-handling"
+    },
+    {
+      "problem": "I need a cold email that doesn't sound like spam.",
+      "skill": "cold-outreach-sequence"
+    },
+    {
+      "problem": "The buyer ghosted me after I sent the proposal.",
+      "skill": "stalled-deal-revival"
+    },
+    {
+      "problem": "Procurement wants 20% off before they sign.",
+      "skill": "pricing-negotiation-prep"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What questions should I ask on a discovery call?",
+      "a": "Ask why they are looking now, how the work is done today, where it breaks with a recent example, what that costs, what they tried before, who else decides, and what date matters. Five to eight good questions with follow-ups beat a long list read in order."
+    },
+    {
+      "q": "What is the difference between BANT and MEDDICC?",
+      "a": "BANT checks Budget, Authority, Need and Timeline and suits smaller, faster deals. MEDDICC checks Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition, and suits larger deals with several people involved; MEDDPICC adds the Paper process."
+    },
+    {
+      "q": "How do I handle a price objection in sales?",
+      "a": "First find out what the price is being compared with: a rival quote, the available budget, or the value the buyer expects. Then answer that specific concern with the buyer's own numbers or a different scope, and trade any concession for something in return rather than discounting straight away."
+    },
+    {
+      "q": "How many times should I follow up with a prospect who does not reply?",
+      "a": "A few useful touches over two to four weeks, each with a real reason to reply, then a polite message saying you will stop. Always honour a request to stop at once, and check the outreach rules in the buyer's country."
+    },
+    {
+      "q": "What is a good sales pipeline coverage ratio?",
+      "a": "There is no single right ratio. Coverage is open pipeline closing in the period divided by the target still to close, and the coverage you need is roughly 1 divided by your own win rate by value, so a team that wins 25% of its pipeline value needs about 4 times coverage."
+    },
+    {
+      "q": "Is cold email legal?",
+      "a": "It depends on where you and the recipient are and how you got the address. Some countries allow business email with an opt-out and accurate sender details, while others need prior consent, so check the official regulator's guidance and your company's policy before sending."
+    }
+  ]
+}
